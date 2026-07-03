@@ -1,0 +1,119 @@
+{
+  "entities": {
+    "siteSettings": {
+      "title": "Site Settings",
+      "description": "Global studio settings, sitemaps, hero text, addresses, and media coordinates",
+      "type": "object",
+      "properties": {
+        "heroTitle": {
+          "type": "string",
+          "description": "Primary display heading in hero section"
+        },
+        "heroSubtitle": {
+          "type": "string",
+          "description": "Secondary contextual text for studio manifesto"
+        },
+        "heroVideoUrl": {
+          "type": "string",
+          "description": "Cinematic 3-second looping architecture video URL"
+        },
+        "address": {
+          "type": "string",
+          "description": "Physical headquarters address"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Contact telephone number"
+        },
+        "email": {
+          "type": "string",
+          "description": "Contact email address"
+        },
+        "coordinates": {
+          "type": "string",
+          "description": "Spatial mapping latitude/longitude details"
+        },
+        "sitemap": {
+          "type": "array",
+          "description": "Studio structural sitemap links and menu configurations"
+        },
+        "manifesto": {
+          "type": "string",
+          "description": "Aesthetic studio principles and design ethos"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "heroTitle",
+        "heroSubtitle",
+        "address",
+        "phone",
+        "email"
+      ]
+    },
+    "projects": {
+      "title": "Architectural Projects",
+      "description": "Individual project portfolios built and designed by KORAL",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "category": {
+          "type": "string"
+        },
+        "year": {
+          "type": "string"
+        },
+        "location": {
+          "type": "string"
+        },
+        "area": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "imageUrl": {
+          "type": "string"
+        },
+        "blueprintUrl": {
+          "type": "string"
+        },
+        "isFeatured": {
+          "type": "boolean"
+        },
+        "status": {
+          "type": "string"
+        },
+        "updatedAt": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "category",
+        "year",
+        "location",
+        "imageUrl"
+      ]
+    }
+  },
+  "firestore": {
+    "settings/global": {
+      "schema": "siteSettings",
+      "description": "Global layout configuration, sitemaps, addresses, and core copy elements"
+    },
+    "projects/{projectId}": {
+      "schema": "projects",
+      "description": "Showcase portfolio entries and wireframe links"
+    }
+  }
+}

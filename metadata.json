@@ -1,0 +1,8 @@
+{
+  "name": "KORAL Architecture",
+  "description": "High-end contemporary architecture studio managing sitemaps, coordinates, design manifestos, and commission briefs through a passcode-protected Firebase panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
